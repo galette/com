@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   id="svg1"
+   sodipodi:version="0.32"
+   inkscape:version="1.3.2 (091e20ef0f, 2023-11-25)"
+   width="210mm"
+   height="297mm"
+   sodipodi:docname="logo_galette_pro2.svg"
+   version="1.1"
+   viewBox="0 0 744.09449 1052.3622"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs3">
+    <linearGradient
+       id="linearGradient6205">
+      <stop
+         style="stop-color:#a1a1a1;stop-opacity:1.0000000;"
+         offset="0.0000000"
+         id="stop6206" />
+      <stop
+         style="stop-color:#acacac;stop-opacity:0.49803922;"
+         offset="0.50000000"
+         id="stop6830" />
+      <stop
+         style="stop-color:#d0d0d0;stop-opacity:0.0000000;"
+         offset="1.0000000"
+         id="stop6207" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient2169">
+      <stop
+         style="stop-color:#ffd585;stop-opacity:1.0000000;"
+         offset="0.0000000"
+         id="stop2170" />
+      <stop
+         style="stop-color:#f0a015;stop-opacity:1.0000000;"
+         offset="1.0000000"
+         id="stop2171" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient2817">
+      <stop
+         style="stop-color:#000000;stop-opacity:0.42268041;"
+         offset="0.0000000"
+         id="stop2818" />
+      <stop
+         style="stop-color:#fcffff;stop-opacity:0.0000000;"
+         offset="1.0000000"
+         id="stop2819" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1562">
+      <stop
+         style="stop-color:#ffc557;stop-opacity:1.0000000;"
+         offset="0.0000000"
+         id="stop1563" />
+      <stop
+         style="stop-color:#f0a015;stop-opacity:1.0000000;"
+         offset="1.0000000"
+         id="stop1564" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2169"
+       id="linearGradient1565"
+       x1="0.12835322"
+       y1="0.54250169"
+       x2="1.0255545"
+       y2="0.28385019" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1562"
+       id="linearGradient2816"
+       x1="0.26345459"
+       y1="0.38033324"
+       x2="0.43797091"
+       y2="0.86091405" />
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient6205"
+       id="radialGradient9090"
+       cx="0.5"
+       cy="0.5"
+       r="0.5"
+       fx="0.5"
+       fy="0.5" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2169"
+       id="linearGradient2168"
+       x1="0.25925925"
+       y1="0.7890625"
+       x2="0.74814814"
+       y2="0.3203125" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2169"
+       id="linearGradient2172"
+       x1="0.4858757"
+       y1="0.8515625"
+       x2="0.80225986"
+       y2="0.2578125" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2169"
+       id="linearGradient2173"
+       x1="0.2"
+       y1="0.7578125"
+       x2="0.68000001"
+       y2="0.2578125" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2169"
+       id="linearGradient3418"
+       x1="0.28346458"
+       y1="0.6953125"
+       x2="0.74015749"
+       y2="0.4296875" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2169-1"
+       id="linearGradient1387"
+       x1="392.76422"
+       y1="379.06757"
+       x2="446.03101"
+       y2="525.75299"
+       gradientTransform="scale(1.052501,0.950118)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       id="linearGradient2169-1">
+      <stop
+         style="stop-color:#ffd585;stop-opacity:1.0000000;"
+         offset="0.0000000"
+         id="stop2170-5" />
+      <stop
+         style="stop-color:#f0a015;stop-opacity:1.0000000;"
+         offset="1.0000000"
+         id="stop2171-9" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient3075">
+      <stop
+         style="stop-color:#ffd585;stop-opacity:1.0000000;"
+         offset="0.0000000"
+         id="stop3077" />
+      <stop
+         style="stop-color:#f0a015;stop-opacity:1.0000000;"
+         offset="1.0000000"
+         id="stop3079" />
+    </linearGradient>
+    <linearGradient
+       y2="349.6185"
+       x2="625.3764"
+       y1="428.56549"
+       x1="351.52786"
+       gradientTransform="scale(1.052501,0.950118)"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient3086"
+       xlink:href="#linearGradient2169-1"
+       inkscape:collect="always" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.913661"
+     inkscape:cx="472.39298"
+     inkscape:cy="623.6737"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     showgrid="false"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:export-bgcolor="#ffffff00" />
+  <metadata
+     id="metadata4">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <cc:license
+           rdf:resource="https://www.gnu.org/licenses/gpl-3.0.html" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(181.7177,-302.255)"
+     id="g3054"
+     inkscape:export-filename="/home/trasher/Bureau/g48px.png"
+     inkscape:export-xdpi="6.2309327"
+     inkscape:export-ydpi="6.2309327">
+    <ellipse
+       inkscape:export-ydpi="90"
+       inkscape:export-xdpi="90"
+       inkscape:export-filename="/home/ltaulell/path1385.png"
+       transform="matrix(-0.09117111,-0.850094,1.018916,-0.224729,-149.5587,1403.643)"
+       id="path1379"
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none"
+       cx="489.375"
+       cy="394.86218"
+       rx="160.625"
+       ry="145" />
+    <ellipse
+       inkscape:export-ydpi="90"
+       inkscape:export-xdpi="90"
+       inkscape:export-filename="/home/ltaulell/path1385.png"
+       transform="matrix(-0.08733334,-0.781981,0.976026,-0.206723,-135.7512,1368.201)"
+       id="path1381"
+       style="opacity:0.98;fill:url(#linearGradient1387);fill-opacity:1;fill-rule:evenodd;stroke:none"
+       cx="489.375"
+       cy="394.86218"
+       rx="160.625"
+       ry="145" />
+    <ellipse
+       inkscape:export-ydpi="90"
+       inkscape:export-xdpi="90"
+       inkscape:export-filename="/home/ltaulell/path1385.png"
+       transform="matrix(-0.09117111,-0.850094,1.018916,-0.224729,-160.8089,1381.143)"
+       id="path1383"
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none"
+       cx="489.375"
+       cy="394.86218"
+       rx="160.625"
+       ry="145" />
+    <ellipse
+       inkscape:export-ydpi="90"
+       inkscape:export-xdpi="90"
+       inkscape:export-filename="/home/ltaulell/path1385.png"
+       transform="matrix(-0.08733334,-0.834958,0.976026,-0.220728,-146.376,1374.656)"
+       id="path1385"
+       style="opacity:0.988764;fill:url(#linearGradient3086);fill-opacity:1;fill-rule:evenodd;stroke:none"
+       cx="489.375"
+       cy="394.86218"
+       rx="160.625"
+       ry="145" />
+  </g>
+  <rect
+     style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:6.0697;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
+     id="rect1"
+     width="638.53333"
+     height="88.502518"
+     x="64.875404"
+     y="555.6969" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:100px;line-height:125%;font-family:Ethnocentric;-inkscape-font-specification:'Ethnocentric, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:0px;word-spacing:0px;display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:6.25393702;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none"
+     x="63.898468"
+     y="634.21301"
+     id="text1"><tspan
+       sodipodi:role="line"
+       id="tspan1"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:100px;font-family:Ethnocentric;-inkscape-font-specification:'Ethnocentric, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:6.25393702;stroke:none;stroke-opacity:1;fill:#000000;fill-opacity:1;stroke-dasharray:none"
+       x="63.898468"
+       y="634.21301">Galette</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:37.5px;line-height:125%;font-family:Sans;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.9375px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     x="313.55038"
+     y="694.19916"
+     id="text2"
+     inkscape:export-filename="../galette_pro.png"
+     inkscape:export-xdpi="29.68"
+     inkscape:export-ydpi="29.68"><tspan
+       sodipodi:role="line"
+       id="tspan2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:37.5px;font-family:Ethnocentric;-inkscape-font-specification:'Ethnocentric, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.9375px"
+       x="313.55038"
+       y="694.19916">Pro</tspan></text>
+</svg>
