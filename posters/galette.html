@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>Galette</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+.tools{gap:14px;padding:11px 20px;font-size:22px}
+.count{padding:9px 16px}.button{padding:9px 18px 9px 14px}.button i{margin-right:8px}
+th{padding:11px 20px}td{padding:8px 20px}
+td .teal{margin-right:12px}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="laptop"><div class="window">
+ <div class="titlebar">{{screen_title}}</div>
+ <div class="tools"><span class="count">{{count}}</span><span class="button"><i class="green">&#xf055;</i>{{add}}</span></div>
+ <table>
+  <tr><th>{{col_name}} <i>&#xf078;</i></th><th>{{col_status}}</th><th>{{col_dues}}</th></tr>
+  <tr class="ok"><td><i class="o teal">&#xf0e0;</i><a>BERNARD Camille</a></td><td>{{founder}}</td><td>{{dues_ok}}</td></tr>
+  <tr class="soon"><td><i class="o teal">&#xf0e0;</i><a>GARNIER Sacha</a></td><td>{{active}}</td><td>{{dues_soon}}</td></tr>
+  <tr class="late"><td><i class="o teal">&#xf0e0;</i><a>LEROY Dominique</a></td><td>{{active}}</td><td>{{dues_late}}</td></tr>
+ </table>
+</div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>

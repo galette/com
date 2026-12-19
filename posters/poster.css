@@ -1,0 +1,66 @@
+/* Shared layout of the Galette posters. One composition per subject, two formats. */
+@font-face{font-family:"Poster Sans";src:url(fonts/PTS55F.ttf);font-weight:400}
+@font-face{font-family:"Poster Sans";src:url(fonts/PTS75F.ttf);font-weight:700}
+@font-face{font-family:"Galette UI";src:url(fonts/LatoLatin-Regular.woff2);font-weight:400}
+@font-face{font-family:"Galette UI";src:url(fonts/LatoLatin-Bold.woff2);font-weight:700}
+@font-face{font-family:"Galette Icons";src:url(fonts/icons.woff2)}
+@font-face{font-family:"Galette Icons Outline";src:url(fonts/outline-icons.woff2)}
+
+:root{--yellow:#ffb619;--ink:#242424}
+*{box-sizing:border-box;margin:0;padding:0}
+body{position:relative;overflow:hidden;background:var(--yellow);color:var(--ink);font-family:"Poster Sans";line-height:1.1}
+body.portrait{width:1080px;height:1350px}
+body.landscape{width:1200px;height:630px}
+
+.brand{font-weight:700;display:flex;align-items:center;white-space:nowrap}
+.brand .soon{background:var(--ink);color:var(--yellow);font-size:.5em;padding:.4em .8em;margin-left:.8em;border-radius:99px}
+.biscuit{position:absolute;display:block}
+h1{font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+/* Black block: facts, and the address as the last cell of the grid */
+.dark{position:absolute;left:0;right:0;bottom:0;background:var(--ink);color:#fff}
+.facts{position:absolute;display:grid;grid-template-columns:1fr 1fr}
+.facts h2{font-weight:700;color:#fff}
+.facts p{color:#cfd0d0;text-wrap:balance}
+.facts .site{color:var(--yellow);font-weight:700;letter-spacing:-.015em;line-height:.9}
+
+.portrait .brand{position:absolute;left:72px;top:54px;font-size:56px}
+.portrait .biscuit{width:370px;right:-76px;top:-34px}
+.portrait .text{position:absolute;left:72px;top:142px}
+.portrait h1{width:712px;font-size:82px;line-height:1.03}
+.portrait .tagline{margin-top:16px;font-size:29px;line-height:1.25}
+.portrait .dark{height:600px}
+.portrait .facts{left:72px;right:72px;bottom:56px;column-gap:56px;row-gap:34px}
+.portrait .facts h2{font-size:36px;margin-bottom:8px}
+.portrait .facts p{font-size:27px;line-height:1.25}
+.portrait .facts .site{font-size:76px;line-height:.9;margin-bottom:14px}
+
+/* Landscape: text on the left, picture on the right, no facts */
+.landscape .brand{position:absolute;left:56px;top:44px;font-size:36px}
+.landscape .biscuit{width:280px;right:-60px;top:-64px}
+.landscape .text{position:absolute;left:56px;top:118px}
+.landscape h1{width:510px;font-size:55px;line-height:1.04}
+.landscape .tagline{margin-top:22px;font-size:23px;line-height:1.25}
+.landscape .dark{height:180px}
+.landscape .facts{left:56px;bottom:40px;display:block}
+.landscape .facts>:not(:last-child){display:none}
+.landscape .facts p{font-size:22px}
+.landscape .facts .site{font-size:62px;margin-bottom:12px}
+
+/* Redrawn Galette screen, drawn at the portrait size and scaled down in landscape */
+.laptop{position:absolute;left:92px;top:510px;width:896px;padding:18px 18px 20px;background:#111;border:2px solid #4a4a4a;border-bottom:0;border-radius:26px 26px 0 0}
+.landscape .laptop{left:592px;top:226px;transform:scale(.61);transform-origin:0 0}
+.laptop::after{content:"";position:absolute;left:-64px;right:-64px;top:100%;height:24px;background:linear-gradient(#e4e5e6,#a9acae);border-radius:3px 3px 20px 20px}
+.laptop::before{content:"";position:absolute;z-index:1;left:50%;top:100%;width:150px;height:9px;margin-left:-75px;background:#8b8e90;border-radius:0 0 9px 9px}
+.window{overflow:hidden;background:#fff;border-radius:6px;font-family:"Galette UI";color:#606060;font-size:25px;line-height:1.2}
+.window i{font:normal 1em/1 "Galette Icons"}
+.window i.o{font-family:"Galette Icons Outline"}
+.titlebar{background:#ffcc5e;color:#242424;text-align:center;font-weight:700;font-size:32px;line-height:1.2;padding:10px}
+.tools{display:flex;align-items:center}
+.count,.button{background:#e0e1e2;color:#505050;font-weight:700;border-radius:5px}
+.green{color:#087d24}.blue{color:#007baa}.red{color:#d22828}.teal{color:#00b5ad}
+table{border-collapse:collapse;width:100%}
+th{background:#f9fafb;color:#007baa;text-align:left;font-weight:700}
+th,td{border:1px solid #c6c6c6;border-width:1px 0 0 1px}
+th:first-child,td:first-child{border-left:0}
+td a{color:#006287;text-decoration:underline}
+tr.ok td{background:#e1fde1}tr.soon td{background:#ffe9ab}tr.late td{background:#ffe9e9}

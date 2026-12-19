@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>Galette mobile</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+/* Screenshots of the application, kept as they are until it is released */
+.phone{position:absolute;border:10px solid #111;border-radius:38px;overflow:hidden;background:#111;box-shadow:0 18px 40px #0004}
+.phone img{display:block;width:100%;border-radius:28px}
+.portrait .phones{position:absolute;left:0;right:0;top:0;height:930px;overflow:hidden}
+.portrait .dark{height:420px}
+.portrait .phone{width:380px;left:126px;top:456px}.portrait .phone+.phone{left:574px;top:516px}
+.landscape .phone{width:284px;left:586px;top:104px}.landscape .phone+.phone{left:890px;top:164px}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}{{soon}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="phones"><div class="phone"><img src="images/mobile-light.webp" alt=""></div><div class="phone"><img src="images/mobile-dark.webp" alt=""></div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>
