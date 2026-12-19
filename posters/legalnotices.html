@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>Legal Notices</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+.titlebar{background:#ffb619}
+.page{height:291px;padding:20px 30px;display:grid;grid-template-columns:1fr 1fr;gap:16px 36px;align-content:start}
+.page b{display:block;color:#505050;font-size:29px;margin-bottom:8px}
+.page .wide{grid-column:1/3}
+.page .blue{text-decoration:none}
+.links{display:flex;justify-content:center;gap:26px;height:54px;align-items:center;border-top:1px solid #ddd;font-size:20px;white-space:nowrap}
+.links b{color:#242424;border-bottom:3px solid #ffb619}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="laptop"><div class="window">
+ <div class="titlebar">{{page1}}</div>
+ <div class="page">
+  <div><b>{{publisher}}</b>{{address}}</div>
+  <div><b>{{contact}}</b><span class="blue">contact@example.org</span><br><span class="blue">www.example.org</span></div>
+  <div class="wide"><b>{{hosting}}</b>{{hosting_text}}</div>
+ </div>
+ <div class="links"><b>{{page1}}</b><span>{{page2}}</span><span>{{page3}}</span></div>
+</div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>

@@ -26,11 +26,11 @@ It needs Chromium and Pillow, and writes `output/<subject>-<format>-<language>[-
 2. Add its texts to `texts.json`.
 3. Run `render.py` with its name, and look at every picture.
 
-For a plugin that is not maintained by the Galette team, name its author, tell it is a third party plugin, and get the author's agreement before publishing.
+For a plugin that is not maintained by the Galette team, get the author's agreement before publishing. This applies to `legalnotices`, `helloasso` and `stripe`; the logos of HelloAsso and Stripe are not used.
 
 ## Keep up to date
 
-- Screens are redrawn from the plugins, with their own labels. The map of `maps` and the website of `oauth2` are imaginary.
+- Screens are redrawn from the plugins, with their own labels. The map of `maps`, the website of `oauth2` and the association of `legalnotices` are imaginary.
 - Dates and remaining days in `galette` texts are computed for 2026-12-19.
 - `events` shows February 2027: the days of each week are in its texts (`week1` to `week4`), as weeks start on Monday in French and on Sunday in English.
 - `maps` is for Galette 1.3: it has to change once Galette 1.4, which includes maps, is released.

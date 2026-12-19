@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>Stripe</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+.window{font-size:22px}
+.tools{padding:9px 18px}.count{padding:7px 14px}
+th,td{padding:10px 14px;white-space:nowrap}
+tr:nth-child(even) td{background:#eee}
+td:nth-child(4),th:nth-child(4){text-align:right}td:last-child,th:last-child{text-align:center}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="laptop"><div class="window">
+ <div class="titlebar">{{screen_title}}</div>
+ <div class="tools"><span class="count">{{count}}</span></div>
+ <table>
+  <tr><th>{{col_date}}</th><th>{{col_member}}</th><th>{{col_reason}}</th><th>{{col_amount}}</th><th>{{col_state}}</th></tr>
+  <tr><td>{{date1}}</td><td><a>BERNARD Camille</a></td><td>{{fee}}</td><td>30</td><td><i class="green">&#xf00c;</i></td></tr>
+  <tr><td>{{date2}}</td><td>{{nobody}}</td><td>{{gift}}</td><td>25</td><td><i class="green">&#xf00c;</i></td></tr>
+  <tr><td>{{date3}}</td><td><a>GARNIER Sacha</a></td><td>{{fee}}</td><td>30</td><td><i class="green">&#xf00c;</i></td></tr>
+  <tr><td>{{date4}}</td><td><a>LEROY Dominique</a></td><td>{{gift}}</td><td>50</td><td><i class="green">&#xf00c;</i></td></tr>
+  <tr><td>{{date5}}</td><td><a>MOREL Alix</a></td><td>{{fee}}</td><td>45</td><td><i class="green">&#xf00c;</i></td></tr>
+ </table>
+</div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>
