@@ -30,5 +30,8 @@ For a plugin that is not maintained by the Galette team, name its author, tell i
 
 ## Keep up to date
 
+- Screens are redrawn from the plugins, with their own labels. The map of `maps` and the website of `oauth2` are imaginary.
 - Dates and remaining days in `galette` texts are computed for 2026-12-19.
+- `events` shows February 2027: the days of each week are in its texts (`week1` to `week4`), as weeks start on Monday in French and on Sunday in English.
+- `maps` is for Galette 1.3: it has to change once Galette 1.4, which includes maps, is released.
 - `mobile` uses real screenshots, in English, of the application under development: replace them once it is released.

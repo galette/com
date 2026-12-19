@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>OAuth2</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+.site-head{display:flex;align-items:center;gap:14px;background:#1f5f8b;color:#fff;font-weight:700;font-size:30px;line-height:1.2;padding:11px 24px}
+.files{position:relative;height:351px;background:#e8f0f5}
+.folders{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 30px;padding:26px 34px;opacity:.5}
+.folders svg{display:block;width:100%;height:136px}
+.login{position:absolute;left:158px;top:42px;width:540px;height:267px;padding:30px;text-align:center;background:#fff;border-radius:12px;box-shadow:0 6px 28px #0004}
+.login b{display:block;color:#242424;font-size:31px;margin-bottom:26px}
+.login .go{display:flex;align-items:center;justify-content:center;gap:14px;background:#ffb619;color:#242424;font-weight:700;font-size:29px;border-radius:7px;padding:15px}
+.login .go img{height:46px}
+.login p{margin-top:24px}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="laptop"><div class="window">
+ <!-- Not a real product: any site of the association, with its button -->
+ <div class="site-head"><i>&#xf07c;</i>{{screen_title}}</div>
+ <div class="files">
+  <div class="folders"><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg><svg viewBox="0 0 100 76"><path d="M8 12h30l8 9h46v47H8z" fill="#6fa5c8"/></svg></div>
+  <div class="login"><b>{{welcome}}</b><div class="go button"><img src="../logo/galette.svg" alt="">{{login}}</div><p>{{no_signup}}</p></div>
+ </div>
+</div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>Events</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+.month{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;font-weight:700;font-size:28px;color:#505050}
+.month .button{background:#2c3e50;color:#fff;font-size:20px;padding:8px 16px}
+.month i{font-size:16px;margin:0 8px}
+.days,.week{display:grid;grid-template-columns:repeat(7,1fr)}
+.days span{text-align:center;font-size:20px;padding:3px;color:#242424;border-top:1px solid #ccc}
+.week{height:63px;border-top:1px solid #ccc;background:repeating-linear-gradient(90deg,#ccc 0 1px,#fff 1px calc(100%/7))}
+.week span{grid-row:1;text-align:right;padding:3px 8px 0;font-size:19px;color:#242424}
+.week b{grid-row:1;align-self:end;margin:0 4px 5px;padding:2px 6px;border-radius:4px;color:#fff;font-size:19px;white-space:nowrap}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="laptop"><div class="window">
+ <div class="titlebar">{{screen_title}}</div>
+ <div class="month">{{month}}<span class="button"><i>&#xf053;</i>{{today}}<i>&#xf054;</i></span></div>
+ <div class="days">{{days}}</div>
+ <!-- February 2027 starts on a Monday; English weeks start on Sunday -->
+ <div class="week">{{week1}}</div>
+ <div class="week">{{week2}}</div>
+ <div class="week">{{week3}}</div>
+ <div class="week">{{week4}}</div>
+</div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>

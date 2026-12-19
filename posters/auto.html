@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{lang}}"><head><meta charset="utf-8"><title>Auto</title>
+<link rel="stylesheet" href="poster.css">
+<style>
+th{padding:10px 18px}td{padding:0 18px;height:101px}
+td:first-child{padding:8px;width:176px}
+td svg{display:block;width:160px;height:85px;border-radius:4px}
+td b{color:#242424}
+</style></head>
+<body class="{{format}}">
+<img class="biscuit" src="../logo/galette.svg" alt="">
+<div class="brand">{{brand}}</div>
+<div class="text"><h1>{{headline}}</h1>
+<p class="tagline">{{tagline}}</p></div>
+<div class="dark"></div>
+<div class="laptop"><div class="window">
+ <div class="titlebar">{{screen_title}}</div>
+ <table>
+  <tr><th>{{col_picture}}</th><th>{{col_owner}}</th><th>{{col_brand}}</th><th>{{col_model}}</th></tr>
+  <tr><td><svg viewBox="0 0 128 68"><path fill="#dcebf3" d="M0 0h128v68H0z"/><path fill="#b9c3a8" d="M0 50h128v18H0z"/><path d="M18 48V38q0-8 10-9l10-2q8-15 26-15t25 15l12 3q9 3 9 12v6z" fill="#c62222"/><path d="M45 27q6-9 17-9v9zM66 18q11 1 16 9H66z" fill="#eaf6fb"/><circle cx="106" cy="36" r="3" fill="#fff3c4"/><circle cx="35" cy="50" r="9" fill="#333"/><circle cx="35" cy="50" r="4" fill="#ddd"/><circle cx="93" cy="50" r="9" fill="#333"/><circle cx="93" cy="50" r="4" fill="#ddd"/></svg></td><td>BERNARD Camille</td><td>Fiat</td><td><b>500</b><br>{{year}} 1970</td></tr>
+  <tr><td><svg viewBox="0 0 128 68"><path fill="#dcebf3" d="M0 0h128v68H0z"/><path fill="#b9c3a8" d="M0 50h128v18H0z"/><path d="M8 48V34l38-4h34l34 4q6 1 6 8v6z" fill="#3f8fc4"/><path d="M74 30 66 17h4l11 13z" fill="#555"/><path d="M40 30q2-6 10-6h4l2 6z" fill="#7a4a2a"/><circle cx="115" cy="39" r="3" fill="#fff3c4"/><path d="M8 41h111" stroke="#e7f1f7" stroke-width="1.500"/><circle cx="30" cy="50" r="9" fill="#333"/><circle cx="30" cy="50" r="4" fill="#ddd"/><circle cx="96" cy="50" r="9" fill="#333"/><circle cx="96" cy="50" r="4" fill="#ddd"/></svg></td><td>GARNIER Sacha</td><td>Peugeot</td><td><b>404</b><br>{{year}} 1965</td></tr>
+  <tr><td><svg viewBox="0 0 128 68"><path fill="#dcebf3" d="M0 0h128v68H0z"/><path fill="#b9c3a8" d="M0 50h128v18H0z"/><path d="M12 46V34Q20 8 48 8q22 0 32 18l22 5q6 2 6 9v6z" fill="#efe6cc" stroke="#a8996b" stroke-width="1.500"/><path d="M29 25q4-11 18-11v11zM51 14q13 0 20 11H51z" fill="#9fc4d6"/><path d="M49 12v34M72 26v20M78 31l26 5" fill="none" stroke="#a8996b" stroke-width="1.500"/><path d="M14 49q2-16 18-16 15 0 18 16zM78 49q2-15 17-15t18 13v2z" fill="#e3d7b4" stroke="#a8996b" stroke-width="1.500"/><circle cx="104" cy="27" r="4.500" fill="#fff3c4" stroke="#a8996b" stroke-width="1.500"/><circle cx="32" cy="50" r="9" fill="#333"/><circle cx="32" cy="50" r="4" fill="#ddd"/><circle cx="94" cy="50" r="9" fill="#333"/><circle cx="94" cy="50" r="4" fill="#ddd"/></svg></td><td>LEROY Dominique</td><td>Citroën</td><td><b>2CV</b><br>{{year}} 1968</td></tr>
+ </table>
+</div></div>
+<div class="facts">
+ <div><h2>{{fact1}}</h2><p>{{fact1_text}}</p></div>
+ <div><h2>{{fact2}}</h2><p>{{fact2_text}}</p></div>
+ <div><h2>{{fact3}}</h2><p>{{fact3_text}}</p></div>
+ <div><p class="site">galette.eu</p><p>{{free}}</p></div>
+</div>
+</body></html>
