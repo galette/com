@@ -4,4 +4,4 @@ This is the main project logo. This is released under the terms of the GPLv3 lic
 
 The `plugins` directory contains a logo for each plugin, all drawn around the Galette biscuit; they are released under the same terms. HelloAsso and Stripe ones are original drawings, not the logos of those companies.
 
-The `icons` directory contains the icons of the [website](https://galette.eu), drawn around the biscuit in the same way; they are released under the same terms.
+The `icons` directory contains the icons of the [website](https://galette.eu) and of the [manual](https://doc.galette.eu), drawn around the biscuit in the same way; they are released under the same terms.
