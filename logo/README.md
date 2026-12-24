@@ -6,6 +6,8 @@ This is the main project logo. This is released under the terms of the GPLv3 lic
 
 The `plugins` directory contains a logo for each plugin, all drawn around the Galette biscuit; they are released under the same terms. HelloAsso and Stripe ones are original drawings, not the logos of those companies.
 
+The `bots` directory contains the avatars of the GitHub bots of the project, drawn around the biscuit in the same way; they are released under the same terms. The PNG files are the ones used on GitHub, their background is `#ffe9bd`.
+
 The `icons` directory contains the icons of the [website](https://galette.eu), of the [manual](https://doc.galette.eu), of the [API documentation](https://apidoc.galette.eu), of the [telemetry](https://telemetry.galette.eu) and of the themes of Galette (`theme-*`), drawn around the biscuit in the same way; they are released under the same terms.
 
 The `headers` directory contains the drawings proposed for the big headers of the [telemetry](https://telemetry.galette.eu), drawn in the same way. The dish and the map were chosen; the slices, the stacks and the oven are kept for later. Figures are those of December 2026. They are released under the same terms, except borders of the map, which come from [mledoze/countries](https://github.com/mledoze/countries) (ODbL).
